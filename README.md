@@ -1,1 +1,0 @@
-# Concert-Seminar-Ticketing-System
